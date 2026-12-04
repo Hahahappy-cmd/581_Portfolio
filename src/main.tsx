@@ -18,6 +18,6 @@ function App() {
    document.title = airSculpt ? 'AirSculpt | Happy Prajapati' : harmony ? 'Four-Part Harmony | Happy Prajapati' : 'Happy Prajapati | CPSC 581 HCI Portfolio';
    setupInteractions();
  }, [airSculpt, harmony]);
- return <><Preloader/><a className="skip" href="#main">Skip to content</a><Navigation caseStudy={caseStudy}/><main id="main">{airSculpt ? <AirSculpt/> : harmony ? <CaseStudy/> : <Home/>}</main><Footer showAcknowledgement={!caseStudy}/></>;
+ return <>{!caseStudy && <Preloader/>}<a className="skip" href="#main">Skip to content</a><Navigation caseStudy={caseStudy}/><main id="main">{airSculpt ? <AirSculpt/> : harmony ? <CaseStudy/> : <Home/>}</main><Footer showAcknowledgement={!caseStudy}/></>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);
