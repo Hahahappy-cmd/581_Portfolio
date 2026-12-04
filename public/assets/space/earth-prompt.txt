@@ -1,0 +1,5 @@
+Generator: built-in image_gen tool. Transparent output requested.
+Reference: user-supplied Earth horizon image, used as visual guidance.
+
+Final prompt:
+Create a photorealistic natural Earth globe asset for a dark space-themed portfolio website. Use the user-provided reference image as composition and atmosphere guidance only: richly detailed blue oceans, green and ochre Africa and Europe, realistic delicate cloud swirls, a thin luminous cyan atmospheric rim, sunlight from upper right, shading towards lower left. Show the ENTIRE circular Earth centered in a square frame with small clear margins, straight on from space. No stars, no moons, no text, no diagrams, no UI. Transparent background outside the globe and atmosphere. The final website will crop this oversized globe into a close curved horizon entering from the right and bottom of the screen. Crisp elegant photographic detail, natural colors, no exaggerated glow or cartoon style.

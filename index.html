@@ -1,2 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Happy Prajapati’s CPSC 581 HCI portfolio: design process, individual contributions and Four-Part Harmony."><meta name="theme-color" content="#090b0c"><title>Happy Prajapati | CPSC 581 HCI Portfolio</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Happy Prajapati’s CPSC 581 HCI portfolio: design process, individual contributions and Four-Part Harmony."><meta name="theme-color" content="#090b0c"><script>
+try {
+  const mode = localStorage.getItem('hp-portfolio-space-mode') === 'deep-space' ? 'deep-space' : 'earth';
+  document.documentElement.dataset.spaceMode = mode;
+  document.querySelector('meta[name="theme-color"]').content = mode === 'deep-space' ? '#090b18' : '#090b0c';
+} catch { document.documentElement.dataset.spaceMode = 'earth'; }
+</script><title>Happy Prajapati | CPSC 581 HCI Portfolio</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>

@@ -58,3 +58,15 @@ AirSculpt media: `demonstration.mp4` is the original supplied video, `write-up.p
 The case study uses `GroupProject-3_ToastConductor.pdf` and `Video Demo.mp4`, copied to `public/assets/toast-conductor/`. Happy’s confirmed contributions are putting the Arduino model together and creating the demonstration video. Sketches, design choices, and prototype photos are group evidence. The case study explicitly distinguishes the working breadboard from the planned coaster/centrepiece housings and scenario walkthroughs from user testing. It does not claim measured reliability or results from a real meal.
 
 `poster.jpg` is the actual prototype photo from report p. 15; `process-*.jpg` are report page renders. The original MP4 is embedded with controls, no autoplay, and `preload="none"`. The project case study skips the homepage intro. Review the draft reflection before submission. No Sources & credits section was added, and the homepage acknowledgement is unchanged.
+
+## Earth / Deep Space atmosphere
+
+The header’s planet switch changes the portfolio atmosphere. Earth is the default and retains the original green accents, with 120 desktop stars and 45 mobile stars. Deep Space uses icy blue accents, violet nebula gradients, and 190 desktop stars or 70 mobile stars. Existing stars keep their positions when switching. Project media and the preloader use their original visuals.
+
+`src/components/SpaceToggle.tsx` provides a keyboard-accessible native button with switch semantics. `src/spaceMode.ts` applies and saves the selection using `hp-portfolio-space-mode`; the head bootstrap in `index.html` restores it before rendering to avoid a color flash. The switch works without storage, and saved changes synchronize between tabs. Reduced motion disables transitions and keeps the hero stars static. The existing offscreen/hidden-tab animation pause behavior remains in place.
+
+### Earth horizon
+
+Earth mode includes a decorative Earth horizon in the homepage hero. `src/components/EarthBackdrop.tsx` uses the locally hosted `public/assets/space/earth.png`, generated with the built-in image_gen tool using the supplied reference as visual guidance. The final prompt is recorded in `public/assets/space/earth-prompt.txt`. This is an illustrative AI-generated asset, not a sourced satellite photograph.
+
+The globe drifts between -12 and +12 degrees over a 16-second alternate animation, with linear timing so movement is noticeable immediately. This is a CSS orbital drift, not a simulated 3D surface rotation. It fades away and pauses in Deep Space mode, pauses offscreen or in a hidden tab, and remains static with reduced motion. The background stays behind a protective dark gradient and uses a gentler opacity on mobile. Project media and the preloader are unchanged.
