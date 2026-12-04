@@ -9,7 +9,7 @@ export default defineConfig({
     writeBundle(options) {
       const output = resolve(options.dir || 'dist');
       // Pages serves these real files for direct visits and refreshes.
-      for (const slug of ['four-part-harmony', 'airsculpt']) {
+      for (const slug of ['four-part-harmony', 'airsculpt', 'toast-conductor']) {
         const caseStudy = resolve(output, 'projects', slug);
         mkdirSync(caseStudy, {recursive: true});
         copyFileSync(resolve(output, 'index.html'), resolve(caseStudy, 'index.html'));

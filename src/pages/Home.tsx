@@ -16,6 +16,17 @@ export function Home() { return <>
   description="Sharing sculpting techniques through movement, practice, and feedback."
   tags={['Embodied interaction', 'Expertise sharing', '3D sculpting']}
 />
+<ProjectCard
+  slug="toast-conductor"
+  image="/assets/toast-conductor/poster.jpg"
+  imageAlt="Toast Conductor Arduino breadboard prototype with lit LEDs, an LCD, buttons, and an ultrasonic sensor"
+  imageHeight={901}
+  label="AUGMENTED EATING EXPERIENCE"
+  context="GROUP PROJECT 03 · PHYSICAL COMPUTING"
+  title="Toast Conductor"
+  description="Using light, sound, and a shared display to bring people into a toast together."
+  tags={['Physical prototyping', 'Arduino', 'Shared interaction']}
+/>
 </div></section>
 <section className="section contact" id="contact"><p className="eyebrow">04 / CONTACT</p><h2>Let’s talk<br />about interaction.</h2><p>Questions about my course work or design process?</p><a className="contact-email" href="mailto:happy.prajapati@ucalgary.ca">happy.prajapati@ucalgary.ca ↗</a></section>
 </>; }
